@@ -1,5 +1,5 @@
 // https://github.com/ToshioCP/Gtk4-tutorial 
-// $ gcc `pkg-config --cflags gtk4` gtk1.c `pkg-config --libs gtk4`
+// $ gcc `pkg-config --cflags gtk4` gtk1.c `pkg-config --libs=gtk4`
 // #include <stdio.h>
 #include <gtk/gtk.h>
 

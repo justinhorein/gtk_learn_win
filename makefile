@@ -1,2 +1,2 @@
 default:
-	g++ `pkg-config --cflags gtk4` pack.c `pkg-config --libs gtk4`
+	gcc `pkg-config --cflags gtk4` pack.c `pkg-config --libs gtk4`
